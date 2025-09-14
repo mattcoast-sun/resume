@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+
+
+:root {
+    --primary-color: blueviolet; 
+    background: whitesmoke; 
+}
+
+
+
+body {
+    font-family: 'Inter', sans-serif; 
+    margin-top: 50px; 
+    margin-left: auto; 
+    margin-right: auto;
+    width: 65%;
+
+}
+
+
+button{
+    display: block; 
+    background-color: aqua;
+}
+
+label{
+    display: block;
+}
+
+.header_center {
+    justify-content: center;
+    text-align: center;
+}
+
+.list {
+    display: inline;
+}
+
+.nav-wrapper{
+    color: var(--primary-color);
+    display: flex; 
+    justify-content: right; 
+}
+
+.nav-item{
+    background: whitesmoke; 
+    margin: 10px; 
+    border: solid blue ;
+    border-radius: 20px;
+    padding: 20px; 
+}
+
+.special_p{
+    color:blue;
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 100px;
+    background-color: skyblue;
+}
+
+.master{
+    color: white; 
+    font-size: 18px; 
+    font-weight:normal; 
+    text-align: left; 
+    margin-top: 2px; 
+    display: flex; 
+    width: 800px; 
+    padding: 20px;
+    background-color: cornflowerblue;
+    border: 8px solid blueviolet;
+    border-radius:20px; 
+    justify-content: center; 
+    margin-left: auto; 
+    margin-right: auto; 
+}
+
+
+.vibey_image{
+    margin-left: auto;
+    margin-right: 20px; 
+    width: 400px; 
+}
+
+.stylish-buttons{
+    border-radius: 20px; 
+    padding: 10px; 
+    background-color: whitesmoke;
+    color: #222222; 
+    font-weight: bold; 
+    border: solid 1px blueviolet; 
+    margin-top: 10px;
+    margin-bottom: 10px; 
+
+}
+
+.subscriber-section{
+    display: box; 
+    justify-content: center;
+}
+
+/* Helps me organize the story*/
+
+.triple_story{
+    color: #222222; 
+    display: flex; 
+    justify-content: space-around; 
+}
+
+.triple_story_paragraph{
+    width: 380px; 
+    padding-left: 60px;
+    padding-right: 60px;  
+}
+
+.triple_story_header{
+    text-align: center ;
+}
